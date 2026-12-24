@@ -120,6 +120,23 @@
     }
     .special { display: grid; grid-template-columns: 7.2rem 1fr 2rem; gap: .35rem .6rem; align-items: center; }
     .special label { color: var(--ink-dim); font-size: .85rem; }
+    .spec-tally {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: .35rem;
+      margin-top: .55rem;
+      font-size: 1rem;
+    }
+    .spec-warn {
+      width: 1.35rem;
+      text-align: center;
+      color: var(--ink);
+      font-size: .95rem;
+      line-height: 1;
+    }
+    .spec-sum { color: var(--ink); letter-spacing: .06em; }
+    .spec-sum.over { color: var(--ink); }
     input[type=range] {
       -webkit-appearance: none;
       appearance: none;
@@ -369,6 +386,11 @@
         <div class="card">
           <div class="field-head"><button type="button" class="chk on" data-check="special"></button><span class="special-title">SPECIAL (1-10)</span></div>
           <div class="special" id="special"></div>
+          <div class="spec-tally">
+            <span class="spec-warn" id="specWarnL"></span>
+            <span class="spec-sum" id="specSum">TOTAL: 35</span>
+            <span class="spec-warn" id="specWarnR"></span>
+          </div>
         </div>
       </div>
       <div class="drop" id="drop-stamp-bases" data-slot="stampBases">Stamp onto these characters (one or many files)
